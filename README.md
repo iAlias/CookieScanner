@@ -7,6 +7,8 @@
 [![Docker](https://img.shields.io/badge/docker-ready-2496ED)](Dockerfile)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+[![Buy me a coffee](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 Cookie Scanner crawls a website with a real, headless browser, collects every cookie it sets —
